@@ -1,0 +1,84 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+
+# Rider IDE files
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# .NET Core build
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Tye
+.tye/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Distribution and publish folders
+out/
+publish/
+wwwroot/
+
+# Coverage and test results
+*.coverage
+*.coveragexml
+coverage*.json
+TestResult.xml
+TestResults/
+nunit-*.xml
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+.nuget/
+*.ncrunchsolution
+*.ncrunchproject
+*.nuget.props
+*.nuget.targets
+*.lock.json
+
+# Entity Framework
+Migrations/
+
+# Logs and temporary files
+*.log
+*.tlog
+*.tmp
+*.bak
+*.cache
+*.swp
+*.DS_Store
+Thumbs.db
+
+# OS generated files
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Docker
+docker-compose.override.yml
+.env
+
+# JetBrains Rider, VS Code or other editor metadata
+.idea/
+*.sln.iml
+.vscode/
