@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  app:
+    container_name: csharp-simple-backend
+    build:
+      context: .
+      dockerfile: dockerfile
+    ports:
+      - "5047:5047"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://+:5047
+    restart: unless-stopped
